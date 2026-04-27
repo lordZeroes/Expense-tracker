@@ -70,7 +70,7 @@ function updateUI() {
     const totalExpenses = expenses.reduce((sum, item) => sum + item.amount, 0);
     const balance = income - totalExpenses;
 
-    balanceDisplay.innerText = ⁠ ₹${balance.toFixed(2)} ⁠;
+    balanceDisplay.innerText = `⁠₹${balance.toFixed(2)}`;
 
     // Build the list
     list.innerHTML = '';
